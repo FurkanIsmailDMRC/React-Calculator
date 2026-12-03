@@ -22,8 +22,6 @@ This project was built using modern web technologies:
   <img src="path/to/screenshot.png" alt="Calculator App Screenshot" width="300px" />
 </div>
 
-*(Not: Projeden bir ekran görüntüsü alıp `screenshots` klasörüne atarak buradaki yolu güncelleyebilirsin.)*
-
 ---
 
 ## 🛠️ Getting Started
