@@ -1,8 +1,35 @@
-# React + Vite
+# React Calculator 🧮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek and simple calculator built with React and Vite. It features a clean user interface and handles basic arithmetic operations smoothly.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [Check out the live site here](https://your-vercel-link.vercel.app) *(Linkini buraya ekleyebilirsin)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+
+## 🚀 Built With
+
+This project was built using modern web technologies:
+* **React** - A JavaScript library for building user interfaces
+* **Vite** - Next Generation Frontend Tooling for fast development
+* **HTML5 & CSS3** - For structure and custom styling
+* **JavaScript (ES6+)** - For logic and calculation handling
+
+---
+
+## 📸 Screenshots
+
+<div align="center">
+  <img src="path/to/screenshot.png" alt="Calculator App Screenshot" width="300px" />
+</div>
+
+*(Not: Projeden bir ekran görüntüsü alıp `screenshots` klasörüne atarak buradaki yolu güncelleyebilirsin.)*
+
+---
+
+## 🛠️ Getting Started
+
+To run this project locally on your machine, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/kullanici-adin/repo-adin.git](https://github.com/kullanici-adin/repo-adin.git)
