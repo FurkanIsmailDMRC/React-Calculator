@@ -2,7 +2,7 @@
 
 A sleek and simple calculator built with React and Vite. It features a clean user interface and handles basic arithmetic operations smoothly.
 
-🔗 **Live Demo:** [Check out the live site here](https://your-vercel-link.vercel.app) *(Linkini buraya ekleyebilirsin)*
+🔗 **Live Demo:** [Check out the live site here](https://react-calculator-aljm.vercel.app/) 
 
 ---
 
